@@ -30,7 +30,7 @@ lms-proto = "0.1"
 
 Example client connection:
 
-```no_run
+```rust,no_run
 use lms_proto::{Hello, SLIM_PORT};
 
 let hello = Hello::new()
@@ -46,7 +46,7 @@ let (mut rx, mut tx) = hello.connect(("127.0.0.1", SLIM_PORT)).unwrap();
 
 Discovery example:
 
-```no_run
+```rust,no_run
 use std::time::Duration;
 use lms_proto::discover;
 
