@@ -1,19 +1,17 @@
 [package]
 name = "Vibe_Player"
-version = "0.10.0-dev"
+version = "0.10.0"
 edition = "2024"
 description = "A music player for the Lyrion Music Server"
 readme = "../README.md"
-homepage = "https://github.com/GeoffClements/lms-player"
 repository = "https://github.com/GeoffClements/lms-player"
 license = "GPL-3.0-or-later"
 keywords = ["audio", "lyrion", "music", "slim"]
 categories = ["command-line-utilities", "multimedia::audio"]
-# authors = ["Geoff Clements <ro2kz0@gmail.com>"]
 
 [package.metadata.deb]
 maintainer = "Geoff Clements <ro2kz0@gmail.com>"
-copyright = "2025, Geoff Clements <ro2kz0@gmail.com>"
+copyright = "2026, Geoff Clements <ro2kz0@gmail.com>"
 section = "universe/sound"
 priority = "optional"
 assets = [
@@ -52,17 +50,17 @@ name = "vibe"
 path = "src/main.rs"
 
 [dependencies]
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 cfg-if = "1.0.5"
-clap = { version = "4.6.7", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 crossbeam = "0.8.5"
 dirs = "7.0.0"
 dns-lookup = "4.0.2"
 hostname = "0.4.2"
-lms-proto = { path = "../lms-proto/", version = "0.1.4-dev" }
-log = "0.4.34"
+lms-proto = { path = "../lms-proto/", version = "0.1.4" }
+log = "0.4.35"
 mac_address  = { workspace = true }
-notify-rust = { version = "4.18.2", default-features = false, features = [
+notify-rust = { version = "4.19.0", default-features = false, features = [
   "dbus",
 ], optional = true }
 pipewire = { version = "0.10.1", features = ["v0_3_50"], optional = true }
